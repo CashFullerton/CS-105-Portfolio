@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #303832;
+  background: #fff;
+  font: 16px/1.6 Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: #49624f;
+}
+
+.container {
+  width: min(900px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+header {
+  border-bottom: 1px solid #e3e6e2;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 0;
+}
+
+.brand {
+  color: #303832;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.nav-links a {
+  color: #4f5b52;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 48px 0;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+
+.note {
+  margin: 0 0 8px;
+  color: #68716b;
+  font-size: 0.9rem;
+}
+
+.chess-logo {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.section {
+  padding: 28px 0;
+  border-top: 1px solid #e3e6e2;
+}
+
+h2 {
+  margin: 0 0 14px;
+  font-size: 1.5rem;
+}
+
+h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.section p {
+  max-width: 700px;
+}
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.project-card {
+  flex: 1 1 280px;
+  padding: 18px;
+  border: 1px solid #e3e6e2;
+}
+
+.project-card p {
+  margin: 8px 0 0;
+}
+
+ul {
+  padding-left: 22px;
+}
+
+li + li {
+  margin-top: 8px;
+}
+
+footer {
+  padding: 12px 0 20px;
+  color: #68716b;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .navigation {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero {
+    align-items: flex-start;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .chess-logo {
+    width: 90px;
+    height: 90px;
+  }
+}
